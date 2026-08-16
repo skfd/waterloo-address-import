@@ -35,6 +35,18 @@ Kitchener's "Planning_Communities" layer under a Waterloo banner
 (point-tested 0.08%); the real fabric is the city's own 26 "District Plans"
 polygons (99.81%).
 
+Entry state probed 2026-08-16 (`onboarding/entry-state-2026-08-16.json`):
+**greenfield, StatCan-seeded** (Mojgan Jadidi's 2016 GTHA campaign, 440 of
+1,122 sampled — the fourth city under the engine's TODO §3 policy) with the
+liveliest organic address community in the portfolio: `jtracey` has run
+addr-improvement sweeps since 2019, "local waterloo resident" surveyed
+street names in 2026-07, `slowbyrne` in 2026-08. No import tags, no wiki
+page — but every year since 2019 shows real local activity, so the
+etiquette bar is higher than a quiet CanVec town: coordinate with jtracey
+and the active locals before proposing anything. Convention watch:
+`addr:province` here is `ON` 45 vs `Ontario` 9 — the REVERSE of
+Guelph/Cornwall/Barrie.
+
 Before any production upload: wiki proposal page, forum announcement, and
 feedback window per the
 [OSM Import Guidelines](https://wiki.openstreetmap.org/wiki/Import/Guidelines)

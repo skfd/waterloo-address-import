@@ -1,0 +1,2024 @@
+{
+  "city": "waterloo",
+  "bbox": [
+    43.43596,
+    -80.62121,
+    43.53087,
+    -80.4752
+  ],
+  "per_box": {
+    "central": {
+      "elements": 445,
+      "users": [
+        [
+          "jtracey",
+          131
+        ],
+        [
+          "Mojgan Jadidi",
+          81
+        ],
+        [
+          "asc",
+          79
+        ],
+        [
+          "tichai",
+          34
+        ],
+        [
+          "andrewpmk",
+          23
+        ],
+        [
+          "meekvarriano",
+          15
+        ],
+        [
+          "galen8183",
+          14
+        ],
+        [
+          "awaterwell",
+          11
+        ]
+      ],
+      "years": [
+        [
+          "2012",
+          1
+        ],
+        [
+          "2013",
+          1
+        ],
+        [
+          "2016",
+          82
+        ],
+        [
+          "2018",
+          5
+        ],
+        [
+          "2019",
+          51
+        ],
+        [
+          "2020",
+          81
+        ],
+        [
+          "2021",
+          19
+        ],
+        [
+          "2022",
+          10
+        ],
+        [
+          "2023",
+          31
+        ],
+        [
+          "2024",
+          72
+        ],
+        [
+          "2025",
+          69
+        ],
+        [
+          "2026",
+          23
+        ]
+      ]
+    },
+    "west": {
+      "elements": 414,
+      "users": [
+        [
+          "Mojgan Jadidi",
+          170
+        ],
+        [
+          "jtracey",
+          89
+        ],
+        [
+          "local waterloo resident",
+          88
+        ],
+        [
+          "awaterwell",
+          42
+        ],
+        [
+          "meekvarriano",
+          5
+        ],
+        [
+          "Kevo",
+          3
+        ],
+        [
+          "fbax",
+          2
+        ],
+        [
+          "NateDaGreat",
+          2
+        ]
+      ],
+      "years": [
+        [
+          "2014",
+          4
+        ],
+        [
+          "2015",
+          3
+        ],
+        [
+          "2016",
+          170
+        ],
+        [
+          "2018",
+          2
+        ],
+        [
+          "2019",
+          2
+        ],
+        [
+          "2020",
+          47
+        ],
+        [
+          "2021",
+          64
+        ],
+        [
+          "2022",
+          19
+        ],
+        [
+          "2023",
+          7
+        ],
+        [
+          "2024",
+          5
+        ],
+        [
+          "2025",
+          3
+        ],
+        [
+          "2026",
+          88
+        ]
+      ]
+    },
+    "northeast": {
+      "elements": 263,
+      "users": [
+        [
+          "Mojgan Jadidi",
+          189
+        ],
+        [
+          "apetresc",
+          34
+        ],
+        [
+          "galen8183",
+          10
+        ],
+        [
+          "jtracey",
+          9
+        ],
+        [
+          "kitchener waterloo friend",
+          5
+        ],
+        [
+          "Rps333",
+          4
+        ],
+        [
+          "andrewpmk",
+          3
+        ],
+        [
+          "permute",
+          2
+        ]
+      ],
+      "years": [
+        [
+          "2014",
+          2
+        ],
+        [
+          "2016",
+          189
+        ],
+        [
+          "2017",
+          5
+        ],
+        [
+          "2018",
+          1
+        ],
+        [
+          "2020",
+          6
+        ],
+        [
+          "2021",
+          35
+        ],
+        [
+          "2023",
+          7
+        ],
+        [
+          "2025",
+          16
+        ],
+        [
+          "2026",
+          2
+        ]
+      ]
+    }
+  },
+  "users": [
+    [
+      "Mojgan Jadidi",
+      440
+    ],
+    [
+      "jtracey",
+      229
+    ],
+    [
+      "local waterloo resident",
+      88
+    ],
+    [
+      "asc",
+      79
+    ],
+    [
+      "awaterwell",
+      53
+    ],
+    [
+      "tichai",
+      34
+    ],
+    [
+      "apetresc",
+      34
+    ],
+    [
+      "andrewpmk",
+      27
+    ],
+    [
+      "galen8183",
+      25
+    ],
+    [
+      "meekvarriano",
+      20
+    ],
+    [
+      "Matthew Darwin",
+      10
+    ],
+    [
+      "cswilson252",
+      9
+    ],
+    [
+      "chrismakesstuff",
+      8
+    ],
+    [
+      "lucasbenninger",
+      5
+    ],
+    [
+      "Rps333",
+      5
+    ],
+    [
+      "kitchener waterloo friend",
+      5
+    ],
+    [
+      "b-jazz-bot",
+      3
+    ],
+    [
+      "Coehill",
+      3
+    ],
+    [
+      "Stuart_L",
+      3
+    ],
+    [
+      "NateDaGreat",
+      3
+    ],
+    [
+      "permute",
+      3
+    ],
+    [
+      "Kevo",
+      3
+    ],
+    [
+      "Graptemys",
+      2
+    ],
+    [
+      "Ryan W",
+      2
+    ],
+    [
+      "Nextasy",
+      2
+    ],
+    [
+      "fbax",
+      2
+    ],
+    [
+      "sdht0",
+      2
+    ],
+    [
+      "Bootprint",
+      2
+    ],
+    [
+      "dalmond",
+      1
+    ],
+    [
+      "MatKeo",
+      1
+    ],
+    [
+      "riuri",
+      1
+    ],
+    [
+      "CjMalone",
+      1
+    ],
+    [
+      "bengerbil",
+      1
+    ],
+    [
+      "hoon",
+      1
+    ],
+    [
+      "psycotica0",
+      1
+    ],
+    [
+      "adomarat",
+      1
+    ],
+    [
+      "Swihail",
+      1
+    ],
+    [
+      "GraydonGeo",
+      1
+    ],
+    [
+      "eireidium",
+      1
+    ],
+    [
+      "MapSpot",
+      1
+    ],
+    [
+      "singpolyma",
+      1
+    ],
+    [
+      "achauhan_Lyft",
+      1
+    ],
+    [
+      "8ob",
+      1
+    ],
+    [
+      "Jianghui Liu",
+      1
+    ],
+    [
+      "JoeGold",
+      1
+    ],
+    [
+      "va2hlx",
+      1
+    ],
+    [
+      "exhibit1b",
+      1
+    ],
+    [
+      "rsitoni_Lyft",
+      1
+    ],
+    [
+      "thampton",
+      1
+    ]
+  ],
+  "years": [
+    [
+      "2012",
+      1
+    ],
+    [
+      "2013",
+      1
+    ],
+    [
+      "2014",
+      6
+    ],
+    [
+      "2015",
+      3
+    ],
+    [
+      "2016",
+      441
+    ],
+    [
+      "2017",
+      5
+    ],
+    [
+      "2018",
+      8
+    ],
+    [
+      "2019",
+      53
+    ],
+    [
+      "2020",
+      134
+    ],
+    [
+      "2021",
+      118
+    ],
+    [
+      "2022",
+      29
+    ],
+    [
+      "2023",
+      45
+    ],
+    [
+      "2024",
+      77
+    ],
+    [
+      "2025",
+      88
+    ],
+    [
+      "2026",
+      113
+    ]
+  ],
+  "kinds": {
+    "node": 639,
+    "way": 483
+  },
+  "changesets": [
+    {
+      "id": 37548063,
+      "user": "Mojgan Jadidi",
+      "created_at": "2016-03-01T17:12:03Z",
+      "changes": 3964,
+      "tags": {
+        "comment": "Adding address ranges for GTHA based on StatCan road network data",
+        "created_by": "JOSM/1.5 (8969 en)",
+        "Discussion": "https://www.mail-archive.com/talk-ca@openstreetmap.org/msg06633.html",
+        "source": "StatCan 92-500-X (http://open.canada.ca)"
+      },
+      "sampled_elements": 166
+    },
+    {
+      "id": 37555329,
+      "user": "Mojgan Jadidi",
+      "created_at": "2016-03-01T21:24:24Z",
+      "changes": 4593,
+      "tags": {
+        "comment": "Adding address ranges for GTHA based on StatCan road network data",
+        "created_by": "JOSM/1.5 (8969 en)",
+        "Discussion": "https://www.mail-archive.com/talk-ca@openstreetmap.org/msg06633.html",
+        "source": "StatCan 92-500-X (http://open.canada.ca)"
+      },
+      "sampled_elements": 88
+    },
+    {
+      "id": 37552958,
+      "user": "Mojgan Jadidi",
+      "created_at": "2016-03-01T19:49:17Z",
+      "changes": 3675,
+      "tags": {
+        "comment": "Adding address ranges for GTHA based on StatCan road network data",
+        "created_by": "JOSM/1.5 (8969 en)",
+        "Discussion": "https://www.mail-archive.com/talk-ca@openstreetmap.org/msg06633.html",
+        "source": "StatCan 92-500-X (http://open.canada.ca)"
+      },
+      "sampled_elements": 85
+    },
+    {
+      "id": 37555730,
+      "user": "Mojgan Jadidi",
+      "created_at": "2016-03-01T21:43:01Z",
+      "changes": 2866,
+      "tags": {
+        "comment": "Adding address ranges for GTHA based on StatCan road network data",
+        "created_by": "JOSM/1.5 (8969 en)",
+        "Discussion": "https://www.mail-archive.com/talk-ca@openstreetmap.org/msg06633.html",
+        "source": "StatCan 92-500-X (http://open.canada.ca)"
+      },
+      "sampled_elements": 75
+    },
+    {
+      "id": 185508885,
+      "user": "local waterloo resident",
+      "created_at": "2026-07-10T23:10:11Z",
+      "changes": 40,
+      "tags": {
+        "comment": "Specify street/place names to addresses",
+        "created_by": "StreetComplete 63.2",
+        "locale": "en-CA",
+        "source": "survey",
+        "StreetComplete:quest_type": "AddAddressStreet"
+      },
+      "sampled_elements": 39
+    },
+    {
+      "id": 81937010,
+      "user": "jtracey",
+      "created_at": "2020-03-09T01:24:45Z",
+      "changes": 445,
+      "tags": {
+        "comment": "tag addr:streetnames where unambiguous",
+        "created_by": "JOSM/1.5 (16051 en)"
+      },
+      "sampled_elements": 36
+    },
+    {
+      "id": 77774197,
+      "user": "tichai",
+      "created_at": "2019-12-01T07:03:14Z",
+      "changes": 131,
+      "tags": {
+        "changesets_count": "13",
+        "comment": "Maple Crt update | King St bike line",
+        "created_by": "iD 2.16.0",
+        "host": "https://www.openstreetmap.org/edit",
+        "ideditor:walkthrough_progress": "startEditing",
+        "ideditor:walkthrough_started": "yes",
+        "imagery_used": "Esri World Imagery",
+        "locale": "en-CA",
+        "resolved:outdated_tags:deprecated_tags": "2"
+      },
+      "sampled_elements": 33
+    },
+    {
+      "id": 114310531,
+      "user": "jtracey",
+      "created_at": "2021-11-28T00:32:26Z",
+      "changes": 1056,
+      "tags": {
+        "comment": "add missing addr:street values, plus some other minor addr improvements",
+        "created_by": "JOSM/1.5 (18324 en)",
+        "source": "local knowledge"
+      },
+      "sampled_elements": 32
+    }
+  ],
+  "conventions": {
+    "sampled": 1122,
+    "keys": [
+      [
+        "addr:housenumber",
+        1122
+      ],
+      [
+        "addr:street",
+        1121
+      ],
+      [
+        "source",
+        653
+      ],
+      [
+        "building",
+        462
+      ],
+      [
+        "addr:city",
+        268
+      ],
+      [
+        "building:levels",
+        176
+      ],
+      [
+        "name",
+        173
+      ],
+      [
+        "addr:postcode",
+        128
+      ],
+      [
+        "website",
+        97
+      ],
+      [
+        "amenity",
+        75
+      ],
+      [
+        "addr:unit",
+        68
+      ],
+      [
+        "opening_hours",
+        59
+      ],
+      [
+        "addr:province",
+        54
+      ],
+      [
+        "brand",
+        52
+      ],
+      [
+        "phone",
+        47
+      ],
+      [
+        "roof:levels",
+        46
+      ],
+      [
+        "brand:wikidata",
+        42
+      ],
+      [
+        "shop",
+        40
+      ],
+      [
+        "cuisine",
+        39
+      ],
+      [
+        "addr:country",
+        35
+      ],
+      [
+        "brand:wikipedia",
+        22
+      ],
+      [
+        "wheelchair",
+        22
+      ],
+      [
+        "operator",
+        22
+      ],
+      [
+        "level",
+        21
+      ],
+      [
+        "check_date",
+        19
+      ]
+    ],
+    "values": {
+      "addr:city": [
+        [
+          "Waterloo",
+          267
+        ],
+        [
+          "Kitchener",
+          1
+        ]
+      ],
+      "addr:country": [
+        [
+          "CA",
+          35
+        ]
+      ],
+      "addr:housename": [
+        [
+          "Canadian Tire Gas Bar",
+          1
+        ],
+        [
+          "Canadian Tire",
+          1
+        ]
+      ],
+      "addr:housenumber": [
+        [
+          "250",
+          30
+        ],
+        [
+          "65",
+          21
+        ],
+        [
+          "50",
+          15
+        ],
+        [
+          "258",
+          11
+        ],
+        [
+          "34",
+          11
+        ],
+        [
+          "8",
+          11
+        ],
+        [
+          "12",
+          10
+        ],
+        [
+          "25",
+          10
+        ]
+      ],
+      "addr:postcode": [
+        [
+          "N2L 6J5",
+          28
+        ],
+        [
+          "N2J 2V9",
+          14
+        ],
+        [
+          "N2J 2Z2",
+          7
+        ],
+        [
+          "N2J 2Y8",
+          5
+        ],
+        [
+          "N2J 4V2",
+          4
+        ],
+        [
+          "N2J 2Z3",
+          4
+        ],
+        [
+          "N2J 3H8",
+          4
+        ],
+        [
+          "N2J 3H6",
+          4
+        ]
+      ],
+      "addr:province": [
+        [
+          "ON",
+          45
+        ],
+        [
+          "Ontario",
+          9
+        ]
+      ],
+      "addr:street": [
+        [
+          "King Street North",
+          90
+        ],
+        [
+          "Erb Street West",
+          58
+        ],
+        [
+          "Weber Street North",
+          53
+        ],
+        [
+          "Auburn Drive",
+          53
+        ],
+        [
+          "University Avenue East",
+          50
+        ],
+        [
+          "Lourdes Street",
+          42
+        ],
+        [
+          "Hickory Street West",
+          38
+        ],
+        [
+          "Pastern Trail",
+          38
+        ]
+      ],
+      "addr:unit": [
+        [
+          "1",
+          5
+        ],
+        [
+          "2",
+          4
+        ],
+        [
+          "6",
+          3
+        ],
+        [
+          "8",
+          3
+        ],
+        [
+          "10",
+          3
+        ],
+        [
+          "5",
+          3
+        ],
+        [
+          "A",
+          2
+        ],
+        [
+          "11",
+          2
+        ]
+      ],
+      "building": [
+        [
+          "house",
+          256
+        ],
+        [
+          "apartments",
+          68
+        ],
+        [
+          "yes",
+          36
+        ],
+        [
+          "retail",
+          34
+        ],
+        [
+          "terrace",
+          33
+        ],
+        [
+          "residential",
+          10
+        ],
+        [
+          "office",
+          6
+        ],
+        [
+          "detached",
+          6
+        ]
+      ],
+      "source": [
+        [
+          "StatCan 92-500-X",
+          550
+        ],
+        [
+          "Bing",
+          69
+        ],
+        [
+          "CanVec_Import_2009",
+          9
+        ],
+        [
+          "Bing;local knowledge",
+          8
+        ],
+        [
+          "CanVec 6.0 - NRCan",
+          6
+        ],
+        [
+          "Bing;survey",
+          4
+        ],
+        [
+          "photo",
+          1
+        ],
+        [
+          "local knowledge",
+          1
+        ]
+      ]
+    },
+    "addr_combos": [
+      [
+        "addr:housenumber+addr:street",
+        824
+      ],
+      [
+        "addr:city+addr:housenumber+addr:street",
+        118
+      ],
+      [
+        "addr:city+addr:housenumber+addr:postcode+addr:street+addr:unit",
+        49
+      ],
+      [
+        "addr:city+addr:housenumber+addr:postcode+addr:street",
+        39
+      ],
+      [
+        "addr:city+addr:country+addr:housenumber+addr:province+addr:street",
+        34
+      ],
+      [
+        "addr:housenumber+addr:postcode+addr:street",
+        18
+      ],
+      [
+        "addr:city+addr:housenumber+addr:postcode+addr:province+addr:street",
+        15
+      ],
+      [
+        "addr:city+addr:housenumber+addr:street+addr:unit",
+        8
+      ]
+    ]
+  },
+  "wiki": {
+    "Canada:Ontario:Waterloo": {
+      "exists": false
+    },
+    "Waterloo, Ontario": {
+      "exists": false
+    }
+  },
+  "recent_changesets": [
+    {
+      "id": "187512203",
+      "user": "Thomasje",
+      "created_at": "2026-08-15T23:50:40Z",
+      "changes": 16,
+      "comment": "Dutch localizations timezones",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187510874",
+      "user": "Coehill",
+      "created_at": "2026-08-15T22:42:19Z",
+      "changes": 1,
+      "comment": "Specify road smoothness",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187510864",
+      "user": "Coehill",
+      "created_at": "2026-08-15T22:41:59Z",
+      "changes": 2,
+      "comment": "Specify paths smoothness",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187509935",
+      "user": "Coehill",
+      "created_at": "2026-08-15T21:58:13Z",
+      "changes": 1,
+      "comment": "Specify paths smoothness",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187508786",
+      "user": "Coehill",
+      "created_at": "2026-08-15T21:16:48Z",
+      "changes": 1,
+      "comment": "Specify parking types",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187508781",
+      "user": "Coehill",
+      "created_at": "2026-08-15T21:16:40Z",
+      "changes": 1,
+      "comment": "Specify road smoothness",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187508768",
+      "user": "Coehill",
+      "created_at": "2026-08-15T21:16:24Z",
+      "changes": 2,
+      "comment": "Specify surfaces",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187508746",
+      "user": "Coehill",
+      "created_at": "2026-08-15T21:15:50Z",
+      "changes": 1,
+      "comment": "Specify whether ways are lit",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187508744",
+      "user": "Coehill",
+      "created_at": "2026-08-15T21:15:43Z",
+      "changes": 2,
+      "comment": "Specify paths smoothness",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187483365",
+      "user": "scarapella",
+      "created_at": "2026-08-15T11:24:07Z",
+      "changes": 1,
+      "comment": "fixing typos",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187462393",
+      "user": "i_e_leibowitz",
+      "created_at": "2026-08-14T20:28:46Z",
+      "changes": 1,
+      "comment": "Specify path surfaces",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187456754",
+      "user": "i_e_leibowitz",
+      "created_at": "2026-08-14T18:02:29Z",
+      "changes": 1,
+      "comment": "Survey opening hours",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187455105",
+      "user": "Qizhen Ruan",
+      "created_at": "2026-08-14T17:21:16Z",
+      "changes": 1,
+      "comment": "fix crossing",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187454395",
+      "user": "Qizhen Ruan",
+      "created_at": "2026-08-14T17:04:36Z",
+      "changes": 1,
+      "comment": "fix sidewalk",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187452355",
+      "user": "cswilson252",
+      "created_at": "2026-08-14T16:22:16Z",
+      "changes": 3,
+      "comment": "add bus stop node",
+      "source": "survey, knowledge",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187452264",
+      "user": "cswilson252",
+      "created_at": "2026-08-14T16:20:13Z",
+      "changes": 4,
+      "comment": "add bus stop node",
+      "source": "survey, knowledge",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187449091",
+      "user": "Hensor",
+      "created_at": "2026-08-14T15:20:38Z",
+      "changes": 23,
+      "comment": "puse un edificio en alaska",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187446125",
+      "user": "scarapella",
+      "created_at": "2026-08-14T14:23:29Z",
+      "changes": 43,
+      "comment": "stubbing out canoe features",
+      "source": "strava heatmap",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187430289",
+      "user": "woodpeck",
+      "created_at": "2026-08-14T09:11:47Z",
+      "changes": 190,
+      "comment": "delete historic=battlefield added by Jobigutenburg, see https://www.openstreetmap.org/changeset/179566483",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187423545",
+      "user": "rollercoasting",
+      "created_at": "2026-08-14T06:23:23Z",
+      "changes": 16,
+      "comment": "Add comprehensive Japanese localization (name:ja, ja-Latn, ja-Kana, ja-Hira) and alt_names to major continent and ocean nodes",
+      "source": "standard geographic names; ALA-LC Romanization of Japanese",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187409990",
+      "user": "marvin3",
+      "created_at": "2026-08-13T19:54:58Z",
+      "changes": 12,
+      "comment": "Spelling of Output-Power corrected.",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187379802",
+      "user": "alokchauhan_Lyft",
+      "created_at": "2026-08-13T09:32:06Z",
+      "changes": 21,
+      "comment": "Added missing roads according to Lyft-owned aerial imagery.",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187378660",
+      "user": "Idahooligan-1",
+      "created_at": "2026-08-13T09:05:36Z",
+      "changes": 22,
+      "comment": "Created 3 benches, 3 unknown objects, and 5 other objects; Updated 4 shelters, 3 restaurants, and 4 other objects",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187368305",
+      "user": "NateDaGreat",
+      "created_at": "2026-08-13T03:24:02Z",
+      "changes": 4,
+      "comment": "path",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187368262",
+      "user": "NateDaGreat",
+      "created_at": "2026-08-13T03:22:46Z",
+      "changes": 10,
+      "comment": "detatch parking aisles",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187368157",
+      "user": "NateDaGreat",
+      "created_at": "2026-08-13T03:15:08Z",
+      "changes": 4,
+      "comment": "surfaces",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187356892",
+      "user": "NateDaGreat",
+      "created_at": "2026-08-12T19:10:59Z",
+      "changes": 13,
+      "comment": "specify path surfaces",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187341365",
+      "user": "API_SIS67_FME",
+      "created_at": "2026-08-12T13:40:00Z",
+      "changes": 3,
+      "comment": "Renseignement de l'adresse pr\u00e9cise sur le b\u00e2timent de la caserne",
+      "source": "SIS67",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187311318",
+      "user": "billargo",
+      "created_at": "2026-08-11T22:46:54Z",
+      "changes": 1,
+      "comment": "changed hours, cuisines, description",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187310051",
+      "user": "Coehill",
+      "created_at": "2026-08-11T21:53:19Z",
+      "changes": 1,
+      "comment": "Specify whether there are cycleways",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187306825",
+      "user": "PinRPG",
+      "created_at": "2026-08-11T20:23:25Z",
+      "changes": 33,
+      "comment": "#tomtom #maproulette mpr.lt/c/55941/t/361126257 | cleaned up cul-de-sac",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187286106",
+      "user": "Unbeatable101",
+      "created_at": "2026-08-11T13:26:53Z",
+      "changes": 11,
+      "comment": "island and turn lane",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187282487",
+      "user": "CjMalone",
+      "created_at": "2026-08-11T12:22:03Z",
+      "changes": 89,
+      "comment": "Add Mucho Burrito website",
+      "source": "Mucho Burrito website",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187274531",
+      "user": "bhartinegi_lyft",
+      "created_at": "2026-08-11T09:44:45Z",
+      "changes": 10,
+      "comment": "Added missing roads according to Bing aerial imagery",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187260981",
+      "user": "riuri",
+      "created_at": "2026-08-11T03:17:26Z",
+      "changes": 6,
+      "comment": "Lancaster St closure",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187260901",
+      "user": "riuri",
+      "created_at": "2026-08-11T03:12:33Z",
+      "changes": 6,
+      "comment": "Opening date for Union St",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187252284",
+      "user": "NateDaGreat",
+      "created_at": "2026-08-10T20:12:05Z",
+      "changes": 1,
+      "comment": "add name to bridge",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187248261",
+      "user": "neuhausr",
+      "created_at": "2026-08-10T18:33:11Z",
+      "changes": 5,
+      "comment": "fixed overlap",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187234536",
+      "user": "Vi2727",
+      "created_at": "2026-08-10T14:07:49Z",
+      "changes": 13,
+      "comment": "Fixed \"privateq\" to private (USA)",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187219005",
+      "user": "user_5589",
+      "created_at": "2026-08-10T09:04:42Z",
+      "changes": 2,
+      "comment": "Fixed with Osmose",
+      "source": "Osmose",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187216106",
+      "user": "mueschel",
+      "created_at": "2026-08-10T08:03:26Z",
+      "changes": 33,
+      "comment": "remove 'way:creation' tags added by Pucciotrex30. No response to changeset comment",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187209584",
+      "user": "FreshlyTweezed",
+      "created_at": "2026-08-10T04:42:50Z",
+      "changes": 81,
+      "comment": "Ontario: Fix opening hours issues",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187208418",
+      "user": "confusedbuffalo-bot",
+      "created_at": "2026-08-10T03:38:47Z",
+      "changes": 5,
+      "comment": "Ontario (Canada): Automatically fix phone number issues: missing country code, extra punctuation",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187207075",
+      "user": "riuri",
+      "created_at": "2026-08-10T02:06:56Z",
+      "changes": 2,
+      "comment": "Updated 2 restaurants",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187206977",
+      "user": "riuri",
+      "created_at": "2026-08-10T01:59:41Z",
+      "changes": 1,
+      "comment": "Updated a restaurant",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187206918",
+      "user": "riuri",
+      "created_at": "2026-08-10T01:54:59Z",
+      "changes": 1,
+      "comment": "Updated a fast_food",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187195118",
+      "user": "slowbyrne",
+      "created_at": "2026-08-09T18:32:39Z",
+      "changes": 14,
+      "comment": "Specify street/place names to addresses",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187194874",
+      "user": "slowbyrne",
+      "created_at": "2026-08-09T18:26:24Z",
+      "changes": 14,
+      "comment": "Survey housenumbers",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187191522",
+      "user": "riuri",
+      "created_at": "2026-08-09T17:16:46Z",
+      "changes": 1,
+      "comment": "Updated a cafe",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187190791",
+      "user": "FreshlyTweezed",
+      "created_at": "2026-08-09T17:04:15Z",
+      "changes": 43,
+      "comment": "Ontario: Fix opening hours issues",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187190276",
+      "user": "PinRPG",
+      "created_at": "2026-08-09T16:51:58Z",
+      "changes": 1,
+      "comment": "Added roundabout/circular tag #tomtom #maproulette mpr.lt/c/55941/t/361126248",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187183408",
+      "user": "NateDaGreat",
+      "created_at": "2026-08-09T14:40:59Z",
+      "changes": 8,
+      "comment": "missing path",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187183352",
+      "user": "NateDaGreat",
+      "created_at": "2026-08-09T14:39:54Z",
+      "changes": 22,
+      "comment": "new baseball diamond alignment",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187161311",
+      "user": "FreshlyTweezed",
+      "created_at": "2026-08-09T05:06:07Z",
+      "changes": 200,
+      "comment": "Ontario: Fix opening hours issues",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187160461",
+      "user": "confusedbuffalo-bot",
+      "created_at": "2026-08-09T04:03:38Z",
+      "changes": 5,
+      "comment": "Ontario (Canada): Automatically fix phone number issues: missing country code, extra punctuation",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187159706",
+      "user": "riuri",
+      "created_at": "2026-08-09T03:13:03Z",
+      "changes": 1,
+      "comment": "Add restaurant",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187158029",
+      "user": "ZeLonewolf",
+      "created_at": "2026-08-09T00:47:21Z",
+      "changes": 86,
+      "comment": "Remove MSA and \u03bcSA boundary relations",
+      "source": "Community consensus to remove these objects from OSM as documented at https://community.openstreetmap.org/t/metropolitan-micropolitan-statistical-areas/146177",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187157339",
+      "user": "cswilson252",
+      "created_at": "2026-08-09T00:00:20Z",
+      "changes": 10,
+      "comment": "Clarify tags so that only vehicles permitted by Sustainable Transport can use road",
+      "source": "survey, knowledge",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187156199",
+      "user": "i_e_leibowitz",
+      "created_at": "2026-08-08T22:57:09Z",
+      "changes": 33,
+      "comment": "Specify surfaces",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187154952",
+      "user": "i_e_leibowitz",
+      "created_at": "2026-08-08T22:02:20Z",
+      "changes": 2,
+      "comment": "Specify path surfaces",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187154302",
+      "user": "asc",
+      "created_at": "2026-08-08T21:39:29Z",
+      "changes": 1,
+      "comment": "Add wikidata id for Harry Class pool",
+      "source": "survey;local knowledge",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187153386",
+      "user": "cswilson252",
+      "created_at": "2026-08-08T21:06:53Z",
+      "changes": 4,
+      "comment": "Update rte 19 stops",
+      "source": "GTFS",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187150802",
+      "user": "cswilson252",
+      "created_at": "2026-08-08T19:51:30Z",
+      "changes": 20,
+      "comment": "King st and area roadworks",
+      "source": "survey, knowledge",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187116097",
+      "user": "NateDaGreat",
+      "created_at": "2026-08-08T04:53:25Z",
+      "changes": 3,
+      "comment": "a couple were missed",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187114964",
+      "user": "Random Ouk",
+      "created_at": "2026-08-08T03:41:03Z",
+      "changes": 1,
+      "comment": "Updated a jewelry shop",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187114673",
+      "user": "Random Ouk",
+      "created_at": "2026-08-08T03:14:43Z",
+      "changes": 1,
+      "comment": "Created a jewelry shop",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187110529",
+      "user": "i_e_leibowitz",
+      "created_at": "2026-08-07T22:48:23Z",
+      "changes": 16,
+      "comment": "Specify surfaces",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187109767",
+      "user": "i_e_leibowitz",
+      "created_at": "2026-08-07T22:18:34Z",
+      "changes": 1,
+      "comment": "Specify whether crosswalks have tactile paving",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187109766",
+      "user": "i_e_leibowitz",
+      "created_at": "2026-08-07T22:18:33Z",
+      "changes": 2,
+      "comment": "Specify whether kerbs have tactile paving",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187109700",
+      "user": "i_e_leibowitz",
+      "created_at": "2026-08-07T22:15:14Z",
+      "changes": 1,
+      "comment": "Determine the heights of kerbs",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187109689",
+      "user": "i_e_leibowitz",
+      "created_at": "2026-08-07T22:14:46Z",
+      "changes": 1,
+      "comment": "Survey if places still exist",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187099929",
+      "user": "bibi6",
+      "created_at": "2026-08-07T17:43:36Z",
+      "changes": 14,
+      "comment": "Remove/replace isolated deprecated tags (bridge=arch, hazard=bicycle)",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187098634",
+      "user": "bibi6",
+      "created_at": "2026-08-07T17:11:31Z",
+      "changes": 9,
+      "comment": "Remove/replace isolated deprecated tags (shop=lingerie, man_made=hot_water_tank)",
+      "source": "deprecated features",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187097338",
+      "user": "bibi6",
+      "created_at": "2026-08-07T16:48:06Z",
+      "changes": 35,
+      "comment": "Remove/replace isolated deprecated tags (shop=gallery) and add buildings",
+      "source": "deprecated features;Bing",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187063652",
+      "user": "DENelson83",
+      "created_at": "2026-08-07T03:15:13Z",
+      "changes": 70,
+      "comment": "Standardize tagging for FAA area control centers",
+      "source": "Wikipedia; FAA; City of Memphis",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187062920",
+      "user": "rsitoni_Lyft",
+      "created_at": "2026-08-07T02:29:06Z",
+      "changes": 9,
+      "comment": "Added missing roads according to Lyft-owned aerial imagery.",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187062878",
+      "user": "sbedwal_Lyft",
+      "created_at": "2026-08-07T02:26:59Z",
+      "changes": 9,
+      "comment": "Added turn:lanes and lanes tags on the intersection according to the Lyft-owned street-level imagery.",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187061077",
+      "user": "sarya_Lyft",
+      "created_at": "2026-08-07T00:30:18Z",
+      "changes": 15,
+      "comment": "Added missing roads according to Esri World Imagery.",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187058334",
+      "user": "Coehill",
+      "created_at": "2026-08-06T22:03:55Z",
+      "changes": 1,
+      "comment": "Specify whether there are cycleways",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187058326",
+      "user": "Coehill",
+      "created_at": "2026-08-06T22:03:29Z",
+      "changes": 5,
+      "comment": "Specify surfaces",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187058248",
+      "user": "Coehill",
+      "created_at": "2026-08-06T21:59:52Z",
+      "changes": 1,
+      "comment": "Specify whether public transport stops have shelters",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187058184",
+      "user": "Coehill",
+      "created_at": "2026-08-06T21:57:16Z",
+      "changes": 3,
+      "comment": "Specify whether ways are lit",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187058172",
+      "user": "Coehill",
+      "created_at": "2026-08-06T21:56:53Z",
+      "changes": 5,
+      "comment": "Specify road smoothness",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187058131",
+      "user": "Coehill",
+      "created_at": "2026-08-06T21:55:26Z",
+      "changes": 21,
+      "comment": "Specify surfaces",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187039721",
+      "user": "bibi6",
+      "created_at": "2026-08-06T15:04:44Z",
+      "changes": 26,
+      "comment": "Remove/repalce isolated deprecated tags (landuse=pond; natural=marsh)",
+      "source": "deprecated features",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187037411",
+      "user": "tannermi",
+      "created_at": "2026-08-06T14:30:10Z",
+      "changes": 17,
+      "comment": "Modification of the end of the Municipal Street, designation of the facility fire route and prohibition of drop off and pick up in the fire route. marking on the map the facility official drop off and pick up area in the John Street parking lot.",
+      "source": "local knowledge",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "187019094",
+      "user": "bhartinegi_lyft",
+      "created_at": "2026-08-06T08:51:28Z",
+      "changes": 12,
+      "comment": "Added missing roads according to Esri world imagery",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "186936165",
+      "user": "Tuwewanzi",
+      "created_at": "2026-08-04T16:52:05Z",
+      "changes": 25,
+      "comment": "Dakota and Lakota Canadian Province and Territory Names from D\u00fazaha\u019e M\u00e1niwi\u019e writings (2007)",
+      "source": "\"Dakota Iapi Ehdakub\" Doris Pratt (D\u00fazaha\u019e M\u00e1ni Wi\u019e) 2007",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "186931628",
+      "user": "cswilson252",
+      "created_at": "2026-08-04T15:22:30Z",
+      "changes": 17,
+      "comment": "Remove route 2 refs from GRT stops",
+      "source": "GTFS, knowledge",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "186930572",
+      "user": "cswilson252",
+      "created_at": "2026-08-04T15:06:16Z",
+      "changes": 4,
+      "comment": "Delete Neuron stations",
+      "source": "survey, knowledge",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "186908847",
+      "user": "sarya_Lyft",
+      "created_at": "2026-08-04T08:10:04Z",
+      "changes": 14,
+      "comment": "Added missing roads according to Lyft-owned aerial imagery.",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "186905660",
+      "user": "dscassel",
+      "created_at": "2026-08-04T06:49:46Z",
+      "changes": 1,
+      "comment": "Created a fire_hydrant",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "186897920",
+      "user": "CAM-Gerlach_Repair",
+      "created_at": "2026-08-04T01:08:18Z",
+      "changes": 29,
+      "comment": "Mass-remove SEO spam added by @misty870808 for service call POIs with malformed tags that are very unlikely to verifiably exist at the indicated locations, and are likely to be part of a lead generation scam",
+      "source": "Bing; Esri World Imagery",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "186897255",
+      "user": "dscassel",
+      "created_at": "2026-08-04T00:29:27Z",
+      "changes": 4,
+      "comment": "Created 3 benches and a bicycle_parking",
+      "source": "",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "186877196",
+      "user": "i_e_leibowitz",
+      "created_at": "2026-08-03T15:34:32Z",
+      "changes": 1,
+      "comment": "Determine information board names",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "186877171",
+      "user": "i_e_leibowitz",
+      "created_at": "2026-08-03T15:34:08Z",
+      "changes": 1,
+      "comment": "Specify board types",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "186876115",
+      "user": "i_e_leibowitz",
+      "created_at": "2026-08-03T15:13:17Z",
+      "changes": 2,
+      "comment": "Specify road surfaces",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "186876113",
+      "user": "i_e_leibowitz",
+      "created_at": "2026-08-03T15:13:06Z",
+      "changes": 1,
+      "comment": "Specify whether parking requires a fee",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "186876003",
+      "user": "i_e_leibowitz",
+      "created_at": "2026-08-03T15:10:49Z",
+      "changes": 1,
+      "comment": "Specify leaf types",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    },
+    {
+      "id": "186874925",
+      "user": "i_e_leibowitz",
+      "created_at": "2026-08-03T14:46:57Z",
+      "changes": 1,
+      "comment": "Specify parking access",
+      "source": "survey",
+      "import": "",
+      "import_page": ""
+    }
+  ]
+}
