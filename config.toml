@@ -1,0 +1,103 @@
+[city]
+slug = "waterloo"
+name = "Waterloo"
+# "District Plans": 26 polygons, all names unique and mixed-case (Beechwood,
+# Lakeshore, Laurelwood, ...), point-tested 2026-08-16 at 99.81% of
+# snapshot-1 addresses. CAUTION for city #9+: the regional hub search
+# (data.waterloo.ca) federates neighbouring orgs — the tempting
+# "Planning_Communities" layer (55 polygons, PLANNING_COMMUNITY) is
+# KITCHENER's org (services1/qAo1OsXi67t7XgmS) and point-tested at 0.08%.
+# The coverage probe exists precisely to catch that. City of Waterloo's own
+# org is services.arcgis.com/ZpeBVw5o1kjit7LT; its CityBoundary layer is
+# noted for 10-boundary-clipping.md.
+neighbourhoods_url = "https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/DistrictPlans/FeatureServer/0/query?where=1%3D1&outFields=DISTNAME,PLANNINGDI&outSR=4326&f=geojson"
+neighbourhood_name_field = "DISTNAME"
+
+[source]
+sqlite_path = "C:/Users/kk/Code/ontario-address-changes/data/waterloo/waterloo.db"
+# FRESHNESS CAVEAT (2026-08-16): the tracker holds exactly one materialized
+# snapshot (1, 2026-06-09); snapshots 2-18 were unchanged-skipped and pulls
+# stopped after 2026-06-27. The source sat still all June, but two months of
+# silence is a tracker-side question to resolve before any upload.
+
+# Per-city projection recipe (multi-city Tier 2), measured against snapshot 1
+# (55,541 rows; ADDRESS_ID populated on only 28.6% and float-formatted —
+# identity synthesizes from `full` for the rest, so missing_sample rides the
+# crc32 path).
+[source_fields]
+# STREET_NM: ALL-CAPS with abbreviated shorts and LONG forms mixed
+# (TRAIL/DR/ST/CRES/CRT) — all in the expansion tables; TODO §9 gates upload.
+street_from = "street"
+full_from = "full"
+# Waterloo publishes NO number field anywhere: the tracker's number column
+# is 100% NULL and the housenumber exists only as the leading token of
+# CIVIC_ADDR. Engine capability added for this city 2026-08-16
+# (number_from = "full"): measured, every clean row derives a one-token
+# number, 0 empty derivations.
+number_from = "full"
+# ...and NO unit field either, yet 23,243 rows (41.9%!) carry a unit as the
+# TAIL of CIVIC_ADDR ("29 BARREL YARDS BLVD 1205") — hidden units, the shape
+# that inflated Hamilton's first baseline. unit = "full-after-street"
+# (engine capability, same day) derives it, and [units] collapses to civic.
+unit = "full-after-street"
+# WARD: integer, 55,488 of 55,541 rows (99.9%).
+ward = "props:WARD"
+# No municipality (not amalgamated), no status field, no ranges, no class —
+# verified against snapshot-1 props (5 keys, 2026-08-16).
+
+# 09-units.md option 2. With the derived unit, 55,541 rows collapse toward
+# 33,401 distinct (derived number, street) pairs — measured 2026-08-16.
+[units]
+policy = "collapse-to-civic"
+
+[run_defaults]
+# Densest central cell (2,984 rows) for first test runs.
+bbox = [43.476, -80.532, 43.488, -80.520]
+overpass_url = "https://overpass-api.de/api/interpreter"
+
+[osm]
+source = "local"
+# Same Ontario PBF as every city in the portfolio.
+pbf_url = "https://download.geofabrik.de/north-america/canada/ontario-latest.osm.pbf"
+# Source-data extent (55,541 rows measured 2026-08-16: lat 43.43596..43.53087,
+# lon -80.62121..-80.47520) plus a small margin. Waterloo abuts Kitchener to
+# the south with no geographic gap — the rectangle inevitably catches
+# Kitchener's built-up edge; see 10-boundary-clipping.md before trusting
+# southern tiles.
+city_bbox = [43.42, -80.64, 43.55, -80.46]
+extract_dir = "data/osm"
+
+[conflation]
+match_radius_m = 100
+match_near_m = 15
+
+[checks]
+match_far = true
+# suffix_range deliberately absent: no lo_num/hi_num in this source.
+city_duplicate = true
+missing_sample = true
+nearby_street_mismatch = true
+
+[check_params.city_duplicate]
+radius_m = 3.0
+
+[check_params.missing_sample]
+every_nth = 50
+
+[check_params.nearby_street_mismatch]
+radius_m = 20.0
+
+[check_params.match_number_drift]
+slack_m = 2.0
+
+[upload]
+changesets_per_minute = 1
+changeset_comment_template = "{city} Open Data address import, run={run_name}"
+
+[export]
+attribution = "City of Waterloo Open Data"
+# Entry-state probe of 2026-08-16 pending at write time (see README). No
+# proposal exists; write and publish one per the OSM Import Guidelines
+# BEFORE any production upload; resolve the tracker freshness caveat and
+# TODO §9 (title-casing) first.
+import_plan = ""
