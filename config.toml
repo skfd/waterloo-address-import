@@ -26,7 +26,8 @@ sqlite_path = "C:/Users/kk/Code/ontario-address-changes/data/waterloo/waterloo.d
 # crc32 path).
 [source_fields]
 # STREET_NM: ALL-CAPS with abbreviated shorts and LONG forms mixed
-# (TRAIL/DR/ST/CRES/CRT) — all in the expansion tables; TODO §9 gates upload.
+# (TRAIL/DR/ST/CRES/CRT) — all in the expansion tables, and title-cased on
+# export since 2026-08-29 ([export] street_case).
 street_from = "street"
 full_from = "full"
 # Waterloo publishes NO number field anywhere: the tracker's number column
@@ -98,6 +99,10 @@ changeset_comment_template = "{city} Open Data address import, run={run_name}"
 attribution = "City of Waterloo Open Data"
 # Entry-state probe of 2026-08-16 pending at write time (see README). No
 # proposal exists; write and publish one per the OSM Import Guidelines
-# BEFORE any production upload; resolve the tracker freshness caveat and
-# TODO §9 (title-casing) first.
+# BEFORE any production upload; resolve the tracker freshness caveat first.
 import_plan = ""
+
+# The source shouts. Title-cased on the export path only, so street_raw keeps
+# the source spelling and conflation is untouched. Swept over all 893 distinct
+# street names 2026-08-29: no all-caps word survives the step.
+street_case = "title"
